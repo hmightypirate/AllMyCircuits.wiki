@@ -53,7 +53,7 @@ This is the list of modules that we have used for version 1 of the car hardware 
     * 1x 47mF 16V electrolytic capacitor to protect the board from the battery voltaje peaks.
 
 # Communications
-Here we use yet a HC-04 or a ESP8266 based device, depending on if we want access via BLuetooth or WiFi. These devices have to be already configured to match with the serial port configuration of the Blue Pill.
+Here we use yet a HC-05 or a ESP8266 based device, depending on if we want access via BLuetooth or WiFi. These devices have to be already configured to match with the serial port configuration of the Blue Pill.
 
 # Other
 * Cables, headers
