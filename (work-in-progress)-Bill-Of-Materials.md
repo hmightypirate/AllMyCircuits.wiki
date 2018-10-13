@@ -38,20 +38,22 @@ This is the list of modules that we have used for version 1 of the car hardware 
 * 7.4V 450mAh 60C 2S Lipo Battery
   * These batteries are small enough gives us enough power for 15-20 minutes of line following and are rechargeable.
 * TB6612FNG based Motor Driver
-  
+  * This device manages the power that reaches the motors.
+  * We need 1, as it can control 2 motors.
 * Pololu 9V Step-Up Voltage Regulator U3V12F9
   * https://www.pololu.com/product/2116
   * We need 1.
-  * You could drive your car without this board, just connect the batteries to the motor drivers. This device makes sure that your motors have always the same voltaje, making the car's behavior more stable between laps.
+  * You could drive your car without this board, just connect the batteries to the motor drivers. This device makes sure that your motors have always the same voltage, making the car's behavior more stable between laps.
 * LM2596 based Ajustable Step Down
   * You can find it in a number of different cheap boards.
-  * We need this board to adjust out batteries voltaje to 3.3V, something that doesn't burn our MCU, communication board and sensors.
+  * We need this board to adjust out batteries voltaje to 3.3 V, something that doesn't burn our MCU, communication board and sensors.
 * Capacitors
   * We need some capacitors to avoid current peaks. More concrete we use:
     * 2x 2pF ceramic capacitors to protect the motors.
     * 1x 47mF 16V electrolytic capacitor to protect the board from the battery voltaje peaks.
 
 # Communications
+Here we use yet a HC-04 or a ESP8266 based device, depending on if we want access via BLuetooth or WiFi. These devices have to be already configured to match with the serial port configuration of the Blue Pill.
 
 # Other
 * Cables, headers
