@@ -1,8 +1,10 @@
-We are using the design in github's [punkto/line_follower_3d_designs](https://github.com/punkto/line_follower_3d_designs) version 1 for our chassis.
+We are using the design in gitlab's [punkto/line_follower_3d_designs](https://gitlab.com/punkto/line_follower_3d_designs) versions 2 and 3 for our chassis.
 
-![Chassis V1](https://raw.githubusercontent.com/punkto/line_follower_3d_designs/master/V1/chassis_printed.jpg)
+![Chassis V2](https://gitlab.com/punkto/line_follower_3d_designs/raw/master/V2/chasis_V2.jpg)
 
-This chassis permits:
+The chassis in V1 has been used many months in the beginning of the project.This chassis permits:
 * Changing the length of the bumper/line sensor.
 * Changing the motors position.
 * Put the hardware modules wherever you want in the chassis.
+
+V2 and V3 chassis are lighter and are designed with a specific PCB board in mind. The PCB board will be open sourced as soon as every thing works as expected :P.
