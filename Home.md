@@ -7,4 +7,4 @@ AllMyCircuits holds the code for:
 
 If you want to compile and use the code for the line follower, better read the README at the repo.
 
-For the hadware part, read this wiki.
+For the hardware part, read this wiki.
