@@ -1,4 +1,4 @@
-We are using the design in gitlab's [punkto/line_follower_3d_designs](https://gitlab.com/punkto/line_follower_3d_designs) versions 2 and 3 for our chassis.
+We are using the design in gitlab's [punkto/line_follower_3d_designs](https://gitlab.com/punkto/line_follower_3d_designs) version 2 for our chassis. Version 3 is our current R&D chassis.
 
 ![Chassis V2](https://gitlab.com/punkto/line_follower_3d_designs/raw/master/V2/chasis_V2.jpg)
 
