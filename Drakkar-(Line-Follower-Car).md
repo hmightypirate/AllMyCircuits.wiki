@@ -18,13 +18,19 @@ The board is the mightyBug-A vXXXX [TODO: Link].
 
 ### Chassis
 
-DC motors were attached to the chassis using these motor-supporters and some clamps. ![https://user-images.githubusercontent.com/7602074/66605449-6c953500-ebb0-11e9-8d22-ef419504789b.png](LINK)
+The chassis is a 3D printed dragster-like car. Many chassis were tested (of different length). The one used in the competition was the "short snout" version (in the left of the image) 
+
+![3D printed Chassis](https://user-images.githubusercontent.com/7602074/66606499-75870600-ebb2-11e9-8ed7-b84b24133567.jpg)
+
+DC motors were attached to the chassis using these motor-supporters and some clamps. ![LINK](https://user-images.githubusercontent.com/7602074/66605449-6c953500-ebb0-11e9-8d22-ef419504789b.png)
+
+Note: Be careful with putting pressure on the motor gears whilst tying the motor with the clamps or you can greatly alter the behaviour of the motors and limit appreciably its lifespan.
 
 ### Wheels
 
-
+Drakkar used in competitions Scaleauto Supersoft foam wheels (25mm diameter). Additives were used to improve the efficiency of the wheels (we tested several hard-grip for wood with similar performance).
 
 ### Software 
-
+The software is compatible with all mightybug-A boards. Drakkar compited in the Oshwdem 2018 with the following commit: 
 
  
