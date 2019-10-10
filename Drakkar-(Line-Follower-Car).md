@@ -6,6 +6,8 @@ Drakkar is a line follower car compatible with the Allmycircuits software.
 
 ## Characteristics
 
+The car used a 3D-printed chassis and DC Pololu motors (30K rpm) with 1:10 gear reduction.
+
 TODO
 
 ### Board
