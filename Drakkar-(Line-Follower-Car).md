@@ -18,8 +18,7 @@ The board is the mightyBug-A vXXXX [TODO: Link].
 
 ### Chassis
 
-
-DC motors were attached to the chassis using these motor-supporters and some clamps.
+DC motors were attached to the chassis using these motor-supporters and some clamps. ![https://user-images.githubusercontent.com/7602074/66605449-6c953500-ebb0-11e9-8d22-ef419504789b.png](LINK)
 
 ### Wheels
 
