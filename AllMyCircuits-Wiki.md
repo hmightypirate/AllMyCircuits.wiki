@@ -12,7 +12,7 @@ The code of the latest version for the Line follower robot can be found in [Line
 
 ## Installation and Compilation
 
-If you want to compile and use the code for the line follower, better read the README at the repo.
+If you want to compile and use the code for the line follower, better read the README at the repo as it provides the most to-date information of installation, compilation and configuration issues.
 
 For generic instructions about uploading binaries to the STM32F103 (with the blue/black pill) or similar follow the  instructions of the Readme file at the root of the project [https://github.com/hmightypirate/AllMyCircuits](https://github.com/hmightypirate/AllMyCircuits)
 
