@@ -30,4 +30,8 @@ Each line follower robot instance is a combination of code, board and chassis. Y
 
 This is a list of different methods we have employed to build certain functionality of the car (e.g. telemmetry, circuit mapping, etc.). 
 
+* Circuit TODO
+* Telemmetry TODO
+* Circuit Mapping: TODO
+
 TODO
