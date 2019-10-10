@@ -16,6 +16,10 @@ Drakkar is a line follower car compatible with the Allmycircuits software and mi
 
 The board is the mightyBug-A vXXXX [TODO: Link].
 
+#### Bill of Materials
+
+TODO
+
 ### Chassis
 
 The chassis is a 3D printed dragster-like car. Many chassis were tested (of different length). The one used in the competition was the "short snout" version (in the left of the image). Download the chassis from here [LINK](https://gitlab.com/punkto/line_follower_3d_designs/blob/master/V2_Drakkars/sigueLineas_V2_base_morro_corto_sin_alas_20181205.fcstd)
