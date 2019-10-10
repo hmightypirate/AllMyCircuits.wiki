@@ -19,7 +19,9 @@ For generic instructions about uploading binaries to the STM32F103 (with the blu
 For the hardware part and concrete car implementations read this wiki.
 
 ## Line Follower car instances
-Each line follower robot instance is a combination of code, board and chassis. You will find specific information of each car in its individual pages. Ordered chronologically those are:
+Each line follower robot instance is a combination of code, board and chassis. All the boards and code are retro-compatible, because the follow the same schematic. 
+
+You will find specific information of each car in its individual pages. Ordered chronologically those are:
 
 * Drakkar [LINK](https://github.com/hmightypirate/AllMyCircuits/wiki/Drakkar-(Line-Follower-Car))
 * Tanngnjóstr
@@ -28,7 +30,7 @@ Each line follower robot instance is a combination of code, board and chassis. Y
 
 ## Tips and tricks
 
-This is a list of different methods we have employed to build certain functionality of the car (e.g. telemmetry, circuit mapping, etc.). 
+This is a list of different methods we have employed to build certain functionality of the car (e.g. telemmetry, circuit mapping, etc.).
 
 * Circuit TODO
 * Telemmetry TODO
