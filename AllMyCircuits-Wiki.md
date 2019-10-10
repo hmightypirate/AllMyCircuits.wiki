@@ -1,9 +1,14 @@
 Welcome to the AllMyCircuits wiki!
 
-AllMyCircuits holds the code for:
+This Wiki contains information about the AllmyCircuits Repository code. Basically, Allmycircuits contains code for a line follower robot based on the ARM microcontroller STM32F103 (the one used in the Blue pill Board).
+
+All the code examples use the C-based libopencm3 library [https://libopencm3.org](https://libopencm3.org)
+
+The repository also holds the code for:
 * Bluepill's hardware C drivers with examples.
-* A code for a line follower compatible with the mightyBug-a boards.
-* A lap stopwatch (called lapcounter) so we can count the time the car needs to complete a lap.
+* A lap stopwatch (called lapcounter) so we can count the time to complete a lap.
+
+The code for the Line follower robot can be found in [Line Follower](https://github.com/hmightypirate/AllMyCircuits/tree/develop/src/mightybug_a)
 
 If you want to compile and use the code for the line follower, better read the README at the repo.[TODO: link here]
 
