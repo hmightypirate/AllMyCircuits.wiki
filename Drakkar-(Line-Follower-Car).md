@@ -10,7 +10,7 @@ Drakkar is a line follower car compatible with the Allmycircuits software and mi
 
 * Most board components are through-hole with very easy soldering.
 
-* The weight of the car (including Lipo batteries) is of 112-118 grams, depending if headers are used in the board or if the components are directly soldered to the board.
+* The weight of the car (including Lipo batteries) is of 112-118 grams, depending if headers are used or if the components are directly soldered to the board.
 
 ### Board
 
