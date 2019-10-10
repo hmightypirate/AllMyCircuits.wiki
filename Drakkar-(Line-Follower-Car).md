@@ -34,7 +34,7 @@ You can find all the chassis and motor supporters here [LINK](https://gitlab.com
 
 ### Wheels
 
-Drakkar used in competitions Scaleauto Supersoft foam wheels (25mm diameter). Additives were used to improve the efficiency of the wheels (we tested several hard-grip for wood with similar performance).
+Drakkar used in competitions Scaleauto Supersoft foam wheels (25mm diameter). Additives were used to improve the efficiency of the wheels (we tested several strong-grip for wood with similar performance).
 
 ### Software 
 The software is compatible with all mightybug-A boards. Drakkar compited in the Oshwdem 2018 with the code of the following commit: [LINK](https://github.com/hmightypirate/AllMyCircuits/commit/34f0f334d65c288cacfaecb146e817cf548c97e1)
