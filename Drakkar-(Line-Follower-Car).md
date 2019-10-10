@@ -26,6 +26,8 @@ DC motors were attached to the chassis using these motor-supporters and some cla
 
 Note: Be careful with putting pressure on the motor gears whilst tying the motor with the clamps or you can greatly alter the behaviour of the motors and limit appreciably its lifespan.
 
+You can find all the chassis and motor supporters here [LINK](https://gitlab.com/punkto/line_follower_3d_designs/tree/master/V2_Drakkars)
+
 ### Wheels
 
 Drakkar used in competitions Scaleauto Supersoft foam wheels (25mm diameter). Additives were used to improve the efficiency of the wheels (we tested several hard-grip for wood with similar performance).
