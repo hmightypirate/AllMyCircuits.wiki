@@ -10,6 +10,8 @@ The repository also holds the code for:
 
 The code for the Line follower robot can be found in [Line Follower](https://github.com/hmightypirate/AllMyCircuits/tree/develop/src/mightybug_a)
 
-If you want to compile and use the code for the line follower, better read the README at the repo.[TODO: link here]
+If you want to compile and use the code for the line follower, better read the README at the repo.
+
+For generic instructions about uploading binaries to the STM32F103 (with the blue/black pill) or similar follow the  instructions of the Readme file at the root of the project [https://github.com/hmightypirate/AllMyCircuits](https://github.com/hmightypirate/AllMyCircuits)
 
 For the hardware part and concrete car implementations read this wiki.
