@@ -27,4 +27,7 @@ Each line follower robot instance is a combination of code, board and chassis. Y
 
 
 ## Tips and tricks
+
+This is a list of different methods we have employed to build certain functionality of the car (e.g. telemmetry, circuit mapping, etc.). 
+
 TODO
