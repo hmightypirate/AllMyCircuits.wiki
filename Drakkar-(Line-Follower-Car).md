@@ -14,7 +14,9 @@ Drakkar is a line follower car compatible with the Allmycircuits software and mi
 
 ### Board
 
-The board is the mightyBug-A vXXXX [TODO: Link].
+The board is the mightyBug-A v1.1. board [LINK](https://github.com/pcounhago/mightybuga-board/tree/master/v1.1).
+
+![](https://github.com/pcounhago/mightybuga-board/blob/master/v1.1/img/board.png)
 
 #### Bill of Materials
 
