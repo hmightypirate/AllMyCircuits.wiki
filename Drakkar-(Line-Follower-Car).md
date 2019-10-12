@@ -20,7 +20,22 @@ The board is the mightyBug-A v1.1. board [LINK](https://github.com/pcounhago/mig
 
 #### Bill of Materials
 
-TODO
+Item | Description | Quantity
+------------ | ------------- | ------------- |
+Bluepill | STM32F103 microcontroller board | 1
+MP2307DN | 3.3V Step-down voltage regulator. Can be found with the name Mini-360 in chinese stores. | 1
+U3V12F9 | 9V Step-up regulator board from Pololu | 1
+Buzzer | Passive buzzer board | 1
+TB6612FNG | 2 Channel motor driver board | 1
+5 mm LED | 5mm LEDs of different colors | 2
+Push button | Through hole push buttons | 3
+100Ω Resistor | Through hole resistors | 5
+47kΩ Resistor | Through hole resistors | 1
+20kΩ Resistor | Through hole resistors | 1
+40x1 Female socket 2.54mm pitch | Female socket to plug, the bluepill, the motor driver and the Bluetooth module to the board | 1
+40x1 Male pin 2.54mm pitch | Male pin strip to plug the motors, the battery, the expansion boards and the jumper to the board | 1
+40x1 Right angle male pin 2.54mm pitch | Male pin strip to connect the reflectance sensor array to the board | 1
+33uF Capacitor | Electrolytic capacitor to connect to the output of the step up regulator | 1
 
 ### Chassis
 
