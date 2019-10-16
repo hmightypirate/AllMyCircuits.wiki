@@ -16,7 +16,7 @@ TODO
 
 ## Wheels
 
-TODO
+Tanngnjostr used in competitions Scaleauto Supersoft foam wheels (25mm diameter). Additives were used to improve the efficiency of the wheels (we tested several strong-grip for wood tracks with similar performance).
 
 ## Software
 TODO - Commit of the competitions
