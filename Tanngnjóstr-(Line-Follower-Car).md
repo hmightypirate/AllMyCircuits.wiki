@@ -6,9 +6,13 @@
 TODO
 
 ## Board
-TODO
+
+The board is the mightyBug-A v2. board. You can find the kicad project here [LINK](https://github.com/pcounhago/mightybuga-board/tree/master/v2).
+
+![](https://raw.githubusercontent.com/pcounhago/mightybuga-board/master/v2/img/buga_board_v2.png)
 
 ## Bill of Materials
+
 TODO
 
 ## Chassis
