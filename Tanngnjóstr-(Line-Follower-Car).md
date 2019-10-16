@@ -7,6 +7,8 @@
 ## Main Characteristics
 TODO
 
+The weight of the car is 80gr.
+
 ## Board
 
 The board is the mightyBug-A v2. board. You can find the kicad project here [LINK](https://github.com/pcounhago/mightybuga-board/tree/master/v2).
