@@ -23,8 +23,8 @@ Each line follower robot instance is a combination of code, board and chassis. A
 
 You will find specific information of each car in its individual pages. Ordered chronologically those are:
 
-* Drakkar [LINK](https://github.com/hmightypirate/AllMyCircuits/wiki/Drakkar-(Line-Follower-Car))
-* Tanngnjóstr
+* [Drakkar](https://github.com/hmightypirate/AllMyCircuits/wiki/Drakkar-(Line-Follower-Car))
+* [Tanngnjóstr](https://github.com/hmightypirate/AllMyCircuits/wiki/Tanngnjóstr-(Line-Follower-Car))
 * Tanngrisnir
 
 
