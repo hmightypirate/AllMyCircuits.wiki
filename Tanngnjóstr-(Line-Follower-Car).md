@@ -73,6 +73,8 @@ The chassis is composed of three 3d printed parts that you can find [here](https
 * The main structure (chasis_back.stl). It has a support for the battery but in the final model it was eliminated).
 * The motor supports (motor_support.stl). 
 
+Those parts are linked together with carbonfiber square tubes of 3mm of diameter.
+
 ## Wheels
 
 Tanngnjostr used in competitions Scaleauto Supersoft foam wheels (25mm diameter). Additives were used to improve the efficiency of the wheels (we tested several strong-grip for wood tracks with similar performance).
