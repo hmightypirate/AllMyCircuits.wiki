@@ -73,3 +73,9 @@ Tanngnjostr used in competitions Scaleauto Supersoft foam wheels (25mm diameter)
 TODO - Commit of the competitions
 
 Latest software is compatible with all mightybug-A boards, including the one used by Tanngnjostr. It contains improvements and bug corrections. Thus, we highly recommend using the latest software version for this car.
+
+### How to program
+
+We have employed the serial port with an FTDI board and a custom connector. 
+
+![](https://user-images.githubusercontent.com/7602074/66944326-3f7fd100-f04d-11e9-9ca2-036b862cb83b.jpg)
