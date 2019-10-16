@@ -67,6 +67,12 @@ Y1 | 5032 8Mhz crystal | 1
 ## Chassis
 TODO
 
+The chassis is composed of three 3d printed parts that you can find [here](https://gitlab.com/punkto/line_follower_3d_designs/tree/master/V6_mighty_buga_v2_board):
+
+* The front wing (bumber.stl)
+* The main structure (chasis_back.stl). It has a support for the battery but in the final model it was eliminated).
+* The motor supports (motor_support.stl). 
+
 ## Wheels
 
 Tanngnjostr used in competitions Scaleauto Supersoft foam wheels (25mm diameter). Additives were used to improve the efficiency of the wheels (we tested several strong-grip for wood tracks with similar performance).
