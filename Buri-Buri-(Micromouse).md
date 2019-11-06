@@ -14,4 +14,4 @@ The main changes we did to the robot is to change the expensive Faulhaber motors
 
 ## Software
 The board and this concrete instance of Bulebule is fully compatible with the Bulebule software (as it is basically the same board).
-You can find the original software ![here](https://github.com/Bulebots/bulebule)
+You can find the original software [here](https://github.com/Bulebots/bulebule)
