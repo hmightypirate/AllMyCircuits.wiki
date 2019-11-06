@@ -1,7 +1,5 @@
 ## Tanngrisnir
-![](https://user-images.githubusercontent.com/7602074/66943461-82d94000-f04b-11e9-8c2d-cb95b0bc1c2d.jpg)
-
-![](https://user-images.githubusercontent.com/7602074/66943462-8371d680-f04b-11e9-9db7-f4d96db994db.jpg)
+![](https://user-images.githubusercontent.com/7602074/68332594-60c95f80-00d7-11ea-8b57-06259c671d0e.jpg)
 
 
 ## Main Characteristics
