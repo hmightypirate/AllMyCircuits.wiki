@@ -25,7 +25,8 @@ You will find specific information of each car in its individual pages. Ordered 
 
 * [Drakkar](https://github.com/hmightypirate/AllMyCircuits/wiki/Drakkar-(Line-Follower-Car))
 * [Tanngnjóstr](https://github.com/hmightypirate/AllMyCircuits/wiki/Tanngnjóstr-(Line-Follower-Car))
-* Tanngrisnir
+* [Tanngrisnir](https://github.com/hmightypirate/AllMyCircuits/wiki/Tanngrisnir-(Line-Follower-Car))
+* [Buri Buri](https://github.com/hmightypirate/AllMyCircuits/wiki/Buri-Buri-(Micromouse))
 
 
 ## Tips and tricks
