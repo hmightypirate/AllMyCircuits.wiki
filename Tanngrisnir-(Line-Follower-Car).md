@@ -71,8 +71,7 @@ The chassis is 3d printed. You can find it [here]
 
 ## Wheels
 
-Contar la historia de las ruedillas
-
+![](https://user-images.githubusercontent.com/7602074/68332598-61fa8c80-00d7-11ea-9c6e-cbee6f051801.jpg)
 
 ## Software
 TODO - Commit of the competitions
