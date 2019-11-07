@@ -29,12 +29,5 @@ You will find specific information of each car in its individual pages. Ordered 
 * [Buri Buri](https://github.com/hmightypirate/AllMyCircuits/wiki/Buri-Buri-(Micromouse))
 
 
-## Tips and tricks
-
-This is a list of different methods we have employed to build certain functionality of the car (e.g. telemmetry, circuit mapping, etc.).
-
-* Circuit TODO
-* Telemmetry TODO
-* Circuit Mapping: TODO
 
 TODO
