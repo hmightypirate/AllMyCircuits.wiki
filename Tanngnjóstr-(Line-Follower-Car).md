@@ -1,6 +1,6 @@
 ## Tanngnjóstr
 
-This is a line follower car compatible with the software of Allmycircuits. Tanngnjóstr is one of the Thor goats. Mythology says they can return to life with some Thor's hammer blow but we are not sure this feature is already implemented in the car (try at your own risk!).
+This is a line follower car compatible with the software of Allmycircuits. Tanngnjóstr is one of the Thor goats. Mythology says they can return to life with some Thor's hammer blow but we are not sure this feature is already implemented in the car (try it at your own risk!).
 
 ![](https://user-images.githubusercontent.com/7602074/66943461-82d94000-f04b-11e9-8c2d-cb95b0bc1c2d.jpg)
 
