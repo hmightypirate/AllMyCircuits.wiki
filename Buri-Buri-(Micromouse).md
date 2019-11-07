@@ -10,6 +10,8 @@ The main difference we have with the original Bulebule are the motors. We have c
 
 The coreless motors were attached to the car with this 3d-printed [motor holders](https://gitlab.com/punkto/line_follower_3d_designs/blob/master/V8_drakkars_for_prototyping/motor_wheel_support.stl)
 
+The holders was initially thought for using four motors (two by each side) but using a configuration with only two motors is also posible.
+
 Rubber bands were used here and there in order to fasten the batteries.
 
 ![IMG_20191106_205658](https://user-images.githubusercontent.com/7602074/68333173-5cea0d00-00d8-11ea-9a17-c552077e4654.jpg)
