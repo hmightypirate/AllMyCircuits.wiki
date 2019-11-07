@@ -27,7 +27,3 @@ You will find specific information of each car in its individual pages. Ordered 
 * [Tanngnjóstr](https://github.com/hmightypirate/AllMyCircuits/wiki/Tanngnjóstr-(Line-Follower-Car))
 * [Tanngrisnir](https://github.com/hmightypirate/AllMyCircuits/wiki/Tanngrisnir-(Line-Follower-Car))
 * [Buri Buri](https://github.com/hmightypirate/AllMyCircuits/wiki/Buri-Buri-(Micromouse))
-
-
-
-TODO
