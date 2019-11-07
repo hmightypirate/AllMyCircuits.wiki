@@ -80,7 +80,7 @@ Those parts are linked together with carbonfiber square tubes of 3mm of diameter
 Tanngnjostr used in competitions Scaleauto Supersoft foam wheels (25mm diameter). Additives were used to improve the efficiency of the wheels (we tested several strong-grip for wood tracks with similar performance).
 
 ## Software
-TODO - Commit of the competitions
+Commit of the competitions - [Oshwdem 2019](https://github.com/hmightypirate/AllMyCircuits/tree/preoshwdem2019)
 
 Latest software is compatible with all mightybug-A boards, including the one used by Tanngnjostr. It contains improvements and bug corrections. Thus, we highly recommend using the latest software version for this car.
 
