@@ -1,8 +1,8 @@
 ## Buri Buri
 
-Buri Buri is a micromouse for solving 16x16 classic mazes taking as basis the amazing [Bulebule project](https://bulebule.readthedocs.io/en/latest/). The name is in itself a tribute to Bulebule, but using the viking reference to Buri (the grandfather of Thor and the primigineous god in the norse tradition [Link to Buri in Wikipedia](https://en.wikipedia.org/wiki/B%C3%BAri).
+Buri Buri is a micromouse for solving 16x16 classic micromouse mazes taking as basis the amazing [Bulebule project](https://bulebule.readthedocs.io/en/latest/). The name is in itself a tribute to Bulebule, but using the viking reference to Buri (the grandfather of Thor and the primigineous god in the norse tradition [Link to Buri in Wikipedia](https://en.wikipedia.org/wiki/B%C3%BAri).
 
-The main changes we did to the robot is to change the expensive Faulhaber motors for using a more economic (and probably with worst performance) coreless mini-drone motors. 
+The main difference we have with the original Bulebule are the motors. We have changed the expensive great Faulhaber motors, using a more economic (and probably with worst performance) coreless mini-drone ones. 
 
 ![IMG_20191106_205508](https://user-images.githubusercontent.com/7602074/68333175-5eb3d080-00d8-11ea-8be6-a22712f4110a.jpg)
 
