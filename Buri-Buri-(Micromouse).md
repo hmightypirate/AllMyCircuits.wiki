@@ -1,8 +1,8 @@
 ## Buri Buri
 
-Buri Buri is a micromouse taking as basis the amazing [Bulebule project](https://bulebule.readthedocs.io/en/latest/) 
+Buri Buri is a micromouse for solving 16x16 classic mazes taking as basis the amazing [Bulebule project](https://bulebule.readthedocs.io/en/latest/). The name is in itself a tribute to Bulebule, but using the viking reference to Buri (the grandfather of Thor and the primigineous god in the norse tradition [Link to Buri in Wikipedia](https://en.wikipedia.org/wiki/B%C3%BAri).
 
-The main changes we did to the robot is to change the expensive Faulhaber motors for using a more economic coreless mini-drone motors. 
+The main changes we did to the robot is to change the expensive Faulhaber motors for using a more economic (and probably with less performance) coreless mini-drone motors. 
 
 ![IMG_20191106_205508](https://user-images.githubusercontent.com/7602074/68333175-5eb3d080-00d8-11ea-8be6-a22712f4110a.jpg)
 
@@ -13,5 +13,14 @@ The main changes we did to the robot is to change the expensive Faulhaber motors
 
 
 ## Software
+
 The board and this concrete instance of Bulebule is fully compatible with the Bulebule software (as it is basically the same board).
-You can find the original software [here](https://github.com/Bulebots/bulebule)
+
+You can find the original software [here](https://github.com/Bulebots/bulebule). 
+
+For Buri Buri, we have forked this project [Buri-version here](https://github.com/themightyteam/bulebule). We have made a few changes over the original software just to have some functional version for the Oshwdem 2019. Mainly we have simplified a little bit the configuration menu and tuned the parameters specific for our car (PID and sensors).
+
+The original project is very well documented and a good starting point for all the people who wants to build their first micromouse. We highly recommend to read all the documentation before starting to build the Buri version.
+
+
+
