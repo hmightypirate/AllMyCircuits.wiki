@@ -90,6 +90,6 @@ Latest software is compatible with all mightybug-A boards, including the one use
 
 ### How to program
 
-We have employed the serial port with an FTDI board and a custom connector. See the user manual instructions on the README of the project.
+We have employed the serial port with an FTDI board and a custom connector. See the user manual instructions in the README of the project.
 
 ![](https://user-images.githubusercontent.com/7602074/66944326-3f7fd100-f04d-11e9-9ca2-036b862cb83b.jpg)
