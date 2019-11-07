@@ -1,13 +1,19 @@
 ## Tanngnjóstr
+
+This is a line follower car compatible with the software of Allmycircuits. Tanngnjóstr is one of the Thor goats. Mythology says they can return to life with some Thor'hammer blow but we are not sure this feature is implemented yet in the car (try at your own risk!).
+
 ![](https://user-images.githubusercontent.com/7602074/66943461-82d94000-f04b-11e9-8c2d-cb95b0bc1c2d.jpg)
 
 ![](https://user-images.githubusercontent.com/7602074/66943462-8371d680-f04b-11e9-9db7-f4d96db994db.jpg)
 
 
 ## Main Characteristics
-TODO
 
-The weight of the car is 80gr.
+* Chassis of carbonfiber pipes and 3d printed parts
+* DC brushed motors with gear ratio of 1:5
+* The weight of the car is 80gr (including batteries). 
+* It can be powered with 2-cell lipo batteries
+* mightybuga board (v2)
 
 ## Board
 
@@ -65,8 +71,6 @@ U4 | TB6612FNG | 1
 Y1 | 5032 8Mhz crystal | 1
 
 ## Chassis
-TODO
-
 The chassis is composed of three 3d printed parts that you can find [here](https://gitlab.com/punkto/line_follower_3d_designs/tree/master/V6_mighty_buga_v2_board):
 
 * The front wing (bumber.stl)
@@ -82,10 +86,10 @@ Tanngnjostr used in competitions Scaleauto Supersoft foam wheels (25mm diameter)
 ## Software
 Commit of the competitions - [Oshwdem 2019](https://github.com/hmightypirate/AllMyCircuits/tree/preoshwdem2019)
 
-Latest software is compatible with all mightybug-A boards, including the one used by Tanngnjostr. It contains improvements and bug corrections. Thus, we highly recommend using the latest software version for this car.
+Latest software is compatible with all mightybug-A boards, including the one used by Tanngnjostr. It contains improvements and bug corrections. Thus, we highly recommend in new builds using the latest software version for this car.
 
 ### How to program
 
-We have employed the serial port with an FTDI board and a custom connector. 
+We have employed the serial port with an FTDI board and a custom connector. See the user manual instructions on the README of the project.
 
 ![](https://user-images.githubusercontent.com/7602074/66944326-3f7fd100-f04d-11e9-9ca2-036b862cb83b.jpg)
