@@ -27,7 +27,9 @@ The tire's molds have been also printed. The stl and FreeCad files are placed in
 We have tested silicone and urethane as material for the tires, having urethane better grip.
 
 ## Encoders
-Bulebule's motors have embedded encoders. We have used two [AMS's AS5145B rotary sensors](https://ams.com/as5145b). We will upload the encoder board soon.
+Bulebule's motors have embedded encoders. We have used two [AMS's AS5145B rotary sensors](https://ams.com/as5145b).
+
+The board used in Buri Buri can be found at [https://github.com/pcounhago/as5145b_board](https://github.com/pcounhago/as5145b_board)
 
 ## Software
 
