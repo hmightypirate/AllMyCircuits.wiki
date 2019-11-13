@@ -13,7 +13,7 @@ You can find plenty of Buriburi's photos [here](https://github.com/themightyteam
 
 The coreless motors were attached to the car with this 3d-printed [motor holders](https://gitlab.com/punkto/line_follower_3d_designs/blob/master/V8_drakkars_for_prototyping/motor_wheel_support.stl)
 
-The holders was initially thought for using four motors (two by each side) but using a configuration with only two motors is also possible.
+The holders were initially thought for using four motors (two by each side) but using a configuration with only two motors is also possible.
 
 Rubber bands were used here and there in order to fasten the batteries.
 
